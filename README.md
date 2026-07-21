@@ -2,7 +2,7 @@
 
 Gap analysis of my resume against two roles:
 - **Primary:** Senior Security Automation Engineer (SOAR) — Mid-Atlantic (fits my location)
-- **Stretch:** Security Architect (SecOps) — Northeast (⚠️ requires NJ–Maine residency; I'm in MD)
+- **Stretch:** Security Architect (SecOps) — Northeast 
 
 Tiered by ROI. Check the box when done; use the Notes column for dates, scores, links.
 
